@@ -14,4 +14,5 @@ dispatch :: String -> IO ()
 dispatch "todayo" = today showOrdinalDate
 dispatch "todayp" = today showPrimeDate
 dispatch "todayw" = today showWeekDate
+dispatch "todayc" = today showCondenseDate
 dispatch _        = today showGregorian

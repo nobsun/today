@@ -71,6 +71,16 @@ executables:
     dependencies:
     - today
 
+  todayc:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -rtsopts
+    # - -threaded
+    # - -with-rtsopts=-N
+    dependencies:
+    - today
+
   pdays:
     main:                Main.hs
     source-dirs:         app/pdays

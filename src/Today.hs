@@ -47,3 +47,6 @@ isProdOfTwoPrimes n = length (factorise n) == 2
 
 readInteger :: String -> Integer
 readInteger = read
+
+showCondenseDate :: Day -> String
+showCondenseDate = filter isDigit . showGregorian
